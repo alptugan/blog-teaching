@@ -15,6 +15,10 @@ https://earth.fm/nature-soundmap/
 The following website is the same idea, it can be implemented for ÖZÜ.
 Also it includes academic writing about the project...
 
+
+[GitHub - ddrayne/birdframe: Listen to the birds outside your window with BirdNET, and paint each day's birdlife into an AI picture for an e-ink frame. A macOS menu-bar app +...](https://github.com/ddrayne/birdframe/tree/main)
+Birdnet
+
 ## Front-end
 [My Audiomoth Sessions](https://audiomoth.ivo-bathke.name/)
 

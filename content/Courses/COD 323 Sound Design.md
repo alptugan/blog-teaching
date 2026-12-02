@@ -301,3 +301,54 @@ Do your own research frequently on search engines like google and social media a
 
 Free online support from professionals: [Composers' Helpline - Sound Scotland](https://sound-scotland.co.uk/event/composers-helpline)
 
+
+---
+
+## Previous Student Final Projects 
+These videos were selected from previous student works. The categories and practices employed in the projects may differ based on your specific project. The videos are intended to provide a general baseline threshold for what I expect in a final project.
+
+### Cartoon
+- [Alp Cihan - Pink Panther sound design](https://www.youtube.com/watch?v=0O2Vq9ZdV5w&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=11)
+- [Kilic\_Edgerunners\_Final\_Sound\_Redesign.mp4](https://drive.google.com/file/d/1CCDAyzetAmPeuxrHY9Jb40UQkRlvu2vO/view?usp=sharing)
+- [Samurai Jack Sound Design by Can Berk Aksay](https://www.youtube.com/watch?v=vWJDEAzy4II&list=PLvcJjvBzWDXaI9XQ0-A9z1z_KYhwnfOBH&index=15)
+
+### Cartoon + Foley + Voice Over
+- [Orhun Artukoğlu - Cartoon (Spiderman) Sound Design & Voice Over](https://www.youtube.com/watch?v=nUMjOZTIbnI&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=16)
+- [Sound Design and Voiceover recording by Sinan Özenç](https://www.youtube.com/watch?v=y2PSbmzFFAI&list=PLvcJjvBzWDXaI9XQ0-A9z1z_KYhwnfOBH&index=3)
+- [Ceren Özcan](https://drive.google.com/file/d/1npxOM9QI_x9rmvMwBLMsOxsL-mZ0QM3F/view?usp=sharing)
+- [Duygu Aksöz: Cartoon + Illustration + Foley + Voice Over](https://drive.google.com/file/d/1bVFFG-ZX0LsNJs142QpZJfOkWnL5SPKP/view?usp=sharing)
+- [Gökalp Taşer](https://drive.google.com/file/d/1y6PVB6vRL5p0zIrUuonDYp7y2W-nfUtt/view?usp=sharing)
+- [Çağla Irmak Badem - Midnight Gospel](https://drive.google.com/file/d/1-VIr68Kpnh9Vn4ysVW_nFIbN2zmY9SlD/view?usp=sharing)
+- [Gizem Çevikman - Foley + Voice Over](https://drive.google.com/file/d/1CUt_CX7wecUQkm-oTFjUK8jomYw9Hbnq/view?usp=sharing)
+
+### Drama + Voice Over
+- [Musa Baghirov - Movie (Great Gatsby the Last Scene) Sound Design & Voice Over Recording](https://www.youtube.com/watch?v=cJxZw_Jo6Y0&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=15)
+
+### Short Movie + Experimental
+- [Backpack Short Film by Edvin Mert Cincioğlu](https://drive.google.com/file/d/1niLqFvVVSX8lDFWCRFHRHpn0yyKVyg0O/view?usp=sharing)
+- [Gül Naz Çoban](https://drive.google.com/file/d/1PMZZz7v8aaIVHtLdGEOGzRrICm2pjNpY/view?usp=sharing)
+- [The Underworld by Sarp Kut Güler](https://drive.google.com/file/d/1T6rHfpWT9Qp_lm4KMYN4g8uJlfmRUjt0/view?usp=sharing)
+- [Haikusal by Simay Karatas](https://drive.google.com/file/d/1YCpcjfamCYZMuhtsxsqfFB5HNwzn99sa/view?usp=sharing) (Static images were converted to video using AI)
+- [4 Moments by Zeynep Buğdaycı](https://drive.google.com/file/d/1Vdhx6D5910iPoc6vDzE0qYyQVxo2HmC-/view?usp=sharing)
+- [Ali Leylekoğlu](https://drive.google.com/file/d/1nHUFwiPvehlr6hiRVlth3rlh-PzPBr6A/view?usp=sharing)
+- [Güney Güner Final](https://drive.google.com/file/d/1CV42AD9WgvTtn-0E1DLUeNx2z4G-2yl0/view?usp=sharing)
+- [Zeynep Aldemir - Feelings](https://drive.google.com/file/d/1wsT4Td9rdXFol26bCQdNhfry1lMkye4F/view?usp=sharing)
+
+### Sci-fi 
+- [Kerem Kansu - Star Wars Sound Design & Voice Over Recording](https://www.youtube.com/watch?v=opaODE2rpAk&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=14)
+- [Kağan Çiçen - Chernobl](https://drive.google.com/file/d/1xtguIUfHGVuwXhZxP79roQtbAlnSF3fk/view?usp=sharing)
+
+### Game Scene + Voice over + Foley
+- [Cem Özgül - Game Sound Design](https://www.youtube.com/watch?v=GcEahoguoK0&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=13)
+- [Arda Kabaca - Game Sound Design & Music Score](https://www.youtube.com/watch?v=V2IuthKr8HU&list=PLvcJjvBzWDXZnXTUtRjMhsMk0-iB1B6Vl&index=12)
+- [Sound Design by Umut Çırak](https://www.youtube.com/watch?v=PebWo5v6BSA&list=PLvcJjvBzWDXaI9XQ0-A9z1z_KYhwnfOBH&index=6)
+- [Onur Alp Solak Final](https://www.youtube.com/watch?v=xL2gzxLFpW0&list=PLvcJjvBzWDXaI9XQ0-A9z1z_KYhwnfOBH&index=18)
+- [Sound Design by Ashkan Jeyhani](https://www.youtube.com/watch?v=kN5WnfRW9sQ&list=PLvcJjvBzWDXaI9XQ0-A9z1z_KYhwnfOBH&index=5&t=5s)
+
+
+### AvderStyle + Social Media Content
+- [Selin Kabadayı - Grandma's Recipe](https://drive.google.com/file/d/1GVNvMUUjUbCvp8atu1TGvMhUtUagICwW/view?usp=sharing)
+
+
+### Documentary
+- [Khaan Saleem-FINAL WORK](https://drive.google.com/file/d/1BAT3R-eLMpBQHzwoT-kDqcFNJyYzTMN7/view?usp=sharing)
